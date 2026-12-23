@@ -30,9 +30,9 @@
     "Author": "lcc",
     "Name": "FramePilot 帧率助手",
     "InternalName": "FramePilot",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.3.0.1",
     "Punchline": "可独立运行，按实测结果选择线程调度，不调整画质和人数。",
-    "Description": "Windows x64 试用版，无需其他性能插件。/fpilot bench 原样测量，/fpilot tune 在 60 至 120 秒内比较可用方案，达到收益条件时本次加载启用。/fpilot off 停止并还原。默认不接管，不改 LithiumXIV 或 SodiumXIV 设置。已有核心限制时请使用原样测量。",
+    "Description": "Windows x64 试用版。可独立运行，默认不调整线程调度，不修改其他插件的设置。用 /fpilot bench 测量当前帧率和帧时间。用 /fpilot tune 对比可用方案（60～120 秒），仅当实测收益达标时才在本次加载期间启用。用 /fpilot off 停止并还原。已有 CPU 核心限制时，请使用 /fpilot bench。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/spqrwk/LccTools-DalamudRepo",
     "DalamudApiLevel": 15,
@@ -42,13 +42,13 @@
       "fps"
     ],
     "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/framepilot.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798050311,
-    "Changelog": "独立运行，无需 LithiumXIV。新增 /fpilot tune 自动对照择优、/fpilot bench 原样采样、共享性能核模式与双线程 CPU 统计。已有调度限制时不接管，插件列表变化或检测到调度冲突时停止。不改画质、人数和动画。"
+    "LastUpdate": 1798050729,
+    "Changelog": "更新插件简介和使用说明。线程调度策略和兼容性检测保持不变。"
   }
 ]
