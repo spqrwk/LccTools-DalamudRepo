@@ -30,7 +30,7 @@
     "Author": "lcc",
     "Name": "FramePilot 帧率助手",
     "InternalName": "FramePilot",
-    "AssemblyVersion": "0.3.0.1",
+    "AssemblyVersion": "0.3.1.0",
     "Punchline": "可独立运行，按实测结果选择线程调度，不调整画质和人数。",
     "Description": "Windows x64 试用版。可独立运行，默认不调整线程调度，不修改其他插件的设置。用 /fpilot bench 测量当前帧率和帧时间。用 /fpilot tune 对比可用方案（60～120 秒），仅当实测收益达标时才在本次加载期间启用。用 /fpilot off 停止并还原。已有 CPU 核心限制时，请使用 /fpilot bench。",
     "ApplicableVersion": "any",
@@ -42,13 +42,13 @@
       "fps"
     ],
     "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/framepilot.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.1",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.1.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.1.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.1.0",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798050729,
-    "Changelog": "更新插件简介和使用说明。线程调度策略和兼容性检测保持不变。"
+    "LastUpdate": 1798052056,
+    "Changelog": "改进性能对照结果展示和采样中断提示，保留原有调度策略和默认设置。"
   }
 ]
