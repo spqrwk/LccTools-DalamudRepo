@@ -30,9 +30,9 @@
     "Author": "lcc",
     "Name": "FramePilot 帧率助手",
     "InternalName": "FramePilot",
-    "AssemblyVersion": "0.1.0.0",
-    "Punchline": "测试性能核调度，按人群密度切换角色显示档位。",
-    "Description": "试用版，适用于 Windows x64。输入 /framepilot 或 /fpilot 打开面板。默认仅监测框架帧时间。可分别测试性能核优先和精简人数的效果。人数管理需先记录精简档，再调回常用档。/framepilot off 停止并还原。实际收益因硬件和场景而异。",
+    "AssemblyVersion": "0.2.0.0",
+    "Punchline": "对照测试框架与绘制线程分核，监测 CPU 时间、慢帧与 GC。",
+    "Description": "Windows x64 试用版。/fpilot 打开面板，/fpilot split 对照测试框架与绘制线程分核，/fpilot test 测试性能核优先，/fpilot off 停止并还原。默认关闭优化。两种调度均保留画质、角色显示数量和动画。可用性和收益取决于硬件与线程布局。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/spqrwk/LccTools-DalamudRepo",
     "DalamudApiLevel": 15,
@@ -42,13 +42,13 @@
       "fps"
     ],
     "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798047182,
-    "Changelog": "首次发布试用版。提供框架更新频率、P99 帧时间及慢帧统计，支持 60 秒性能核与人数档位对照测试。优化默认关闭，输入 /framepilot 打开面板。"
+    "LastUpdate": 1798048781,
+    "Changelog": "0.2 试用版新增框架与绘制线程分核对照、线程 CPU 时间、换核观测和 GC 暂停统计。测试中持续明显变慢时提前还原。移除自动调整人数，保留旧版备份手动恢复。输入 /fpilot split 测试，/fpilot off 还原。"
   }
 ]
