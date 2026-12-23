@@ -25,5 +25,30 @@
     "DownloadCount": 0,
     "LastUpdate": 1792946001,
     "Changelog": "优化自动修理流程：切换地图、战斗结束及团灭复活后重新检查装备；不可操作时延迟 2 秒后重新检测，状态允许时立即修理。"
+  },
+  {
+    "Author": "lcc",
+    "Name": "FramePilot 帧率助手",
+    "InternalName": "FramePilot",
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "测试性能核调度，按人群密度切换角色显示档位。",
+    "Description": "试用版，适用于 Windows x64。输入 /framepilot 或 /fpilot 打开面板。默认仅监测框架帧时间。可分别测试性能核优先和精简人数的效果。人数管理需先记录精简档，再调回常用档。/framepilot off 停止并还原。实际收益因硬件和场景而异。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/spqrwk/LccTools-DalamudRepo",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Tags": [
+      "performance",
+      "fps"
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798047182,
+    "Changelog": "首次发布试用版。提供框架更新频率、P99 帧时间及慢帧统计，支持 60 秒性能核与人数档位对照测试。优化默认关闭，输入 /framepilot 打开面板。"
   }
 ]
