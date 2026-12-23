@@ -30,9 +30,9 @@
     "Author": "lcc",
     "Name": "FramePilot 帧率助手",
     "InternalName": "FramePilot",
-    "AssemblyVersion": "0.2.0.0",
-    "Punchline": "对照测试框架与绘制线程分核，监测 CPU 时间、慢帧与 GC。",
-    "Description": "Windows x64 试用版。/fpilot 打开面板，/fpilot split 对照测试框架与绘制线程分核，/fpilot test 测试性能核优先，/fpilot off 停止并还原。默认关闭优化。两种调度均保留画质、角色显示数量和动画。可用性和收益取决于硬件与线程布局。",
+    "AssemblyVersion": "0.3.0.0",
+    "Punchline": "可独立运行，按实测结果选择线程调度，不调整画质和人数。",
+    "Description": "Windows x64 试用版，无需其他性能插件。/fpilot bench 原样测量，/fpilot tune 在 60 至 120 秒内比较可用方案，达到收益条件时本次加载启用。/fpilot off 停止并还原。默认不接管，不改 LithiumXIV 或 SodiumXIV 设置。已有核心限制时请使用原样测量。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/spqrwk/LccTools-DalamudRepo",
     "DalamudApiLevel": 15,
@@ -42,13 +42,13 @@
       "fps"
     ],
     "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.2.0.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.3.0.0",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798048781,
-    "Changelog": "0.2 试用版新增框架与绘制线程分核对照、线程 CPU 时间、换核观测和 GC 暂停统计。测试中持续明显变慢时提前还原。移除自动调整人数，保留旧版备份手动恢复。输入 /fpilot split 测试，/fpilot off 还原。"
+    "LastUpdate": 1798050311,
+    "Changelog": "独立运行，无需 LithiumXIV。新增 /fpilot tune 自动对照择优、/fpilot bench 原样采样、共享性能核模式与双线程 CPU 统计。已有调度限制时不接管，插件列表变化或检测到调度冲突时停止。不改画质、人数和动画。"
   }
 ]
