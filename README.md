@@ -1,6 +1,6 @@
 # LCC Tools Dalamud Repository
 
-LCC Tools 的 Dalamud 自定义插件仓库，仅发布编译并混淆后的插件产物，不包含源代码。
+本仓库发布编译并混淆后的 Dalamud 插件，以及 [AEAssist4 外部 ACR 安装包](#aeassist4-外部-acr--lcc-machinist-400)，不包含源代码。
 
 ## 添加仓库
 
@@ -15,6 +15,28 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 ## 直接下载
 
 - [latest.zip](plugins/lccTools/latest.zip)
+
+## AEAssist4 外部 ACR · Lcc Machinist 4.0.0
+
+机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。已在 AEAssist4 1.4.1 上做模拟验证。
+
+### 在线安装与更新
+
+打开 AEAssist4 → 战斗循环 → 外部 ACR，添加以下仓库地址，刷新后安装 **Lcc Machinist**。
+
+```text
+https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr-repo.json
+```
+
+外部 ACR 安装器只更新循环文件，保留玩家的浮窗设置。上面的 `pluginmaster.json` 供 Dalamud 插件安装器使用。
+
+### 首次安装并使用四图标布局
+
+1. [下载包含默认布局的完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.0-DefaultLayout.zip)。
+2. 关闭游戏后，将压缩包里的 `ACR` 和 `CombatRoutine` 文件夹合并到 `pluginConfigs/AEAssist4/` 下。已有个人布局时保留原有的 `overlay-layout.json`。
+3. 启动游戏，在 AEAssist4 中选择 **Lcc Machinist**。机工热键默认显示爆发药、极限技、冲刺和内丹，另 9 个键盘绑定仍可使用。机工开关分三列，底部两排是联动按钮。若浮窗超出屏幕，可在 AEAssist4 浮窗设置中重置位置。
+
+后续可直接通过上面的外部 ACR 仓库更新。
 
 ## 命令
 
