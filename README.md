@@ -20,10 +20,20 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。已在 AEAssist4 1.4.1 上做模拟验证。
 
-### 4.0.1 新增可选的 AE3 经典界面
+### 4.0.2 恢复 AE3 独立悬浮窗
 
-- 在线更新后，输入 `/ae hub`，打开 **经典 QT** 或 **经典热键**，点击「弹出独立窗口」。两块面板默认内嵌，不影响原有浮窗。
-- 点击 Logo 切换毛玻璃或米色纸感，调整图标显隐和列数。拖动按钮可以排序，高难和日随可以分别保存布局与 QT 预设。
+输入 `/ae hub`，打开 **经典悬浮窗**，点击「弹出独立窗口」。机工状态图标、Logo、QT 和热键各自独立，默认在屏幕左上方。已有经典布局的玩家首次升级时默认弹出。
+
+| 操作 | 功能 |
+|---|---|
+| 左键点击机工图标 | 暂停或恢复 LccMch 自动循环。AE4 全局启停仍由状态栏控制。 |
+| 右键点击机工图标 | 停手或恢复。也可输入 `/Lcc_Mch resume` 解除本地暂停和停手。 |
+| 中键点击机工图标或点击右上角的加减号 | 收起或展开其他经典浮窗。 |
+| 右键拖动窗口，左键拖动按钮 | 分别移动窗口或调整按钮顺序。 |
+| Shift + 左键点击 QT 或热键 | 隐藏单个按钮。 |
+| 点击 Logo 或 Shift + 左键点击机工图标 | 打开设置，恢复隐藏的按钮、重置位置或切换主题。 |
+
+- 可按等级和高难／日随自动隐藏按钮。高难和日随分别保存布局与 QT 预设。
 - 「加热野火一套」「攒资源」「高难模式」支持单键联动。经典 QT 显示循环使用的值，原生开关保留 AE4 保存的值。点击「跟随 AE4」清除临时调整。全局启停和键盘绑定仍由 AE4 管理。
 
 ### 在线安装与更新
@@ -38,7 +48,7 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr-repo.json
 
 ### 首次安装并使用四图标布局
 
-1. [下载包含默认布局的 4.0.1 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.1-DefaultLayout.zip)。
+1. [下载包含默认布局的 4.0.2 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.2-DefaultLayout.zip)。
 2. 关闭游戏后，将压缩包里的 `ACR` 和 `CombatRoutine` 文件夹合并到 `pluginConfigs/AEAssist4/` 下。已有个人布局时保留原有的 `overlay-layout.json`。
 3. 启动游戏，在 AEAssist4 中选择 **Lcc Machinist**。机工热键默认显示爆发药、极限技、冲刺和内丹，另 9 个键盘绑定仍可使用。机工开关分三列，底部两排是联动按钮。若浮窗超出屏幕，可在 AEAssist4 浮窗设置中重置位置。
 

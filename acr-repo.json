@@ -9,15 +9,15 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.0.1",
-      "description": "机工士 PvE 循环。新增可选的 AE3 经典 QT 和热键面板，支持单键联动、拖拽排序和高难／日随预设。在 /ae hub 中打开。",
+      "version": "4.0.2",
+      "description": "机工士 PvE 循环。恢复 AE3 机工状态图标、Logo、QT 和热键独立悬浮窗，支持拖动、单项隐藏与一键收起。输入 /ae hub 打开「经典悬浮窗」。",
       "jobs": [
         "MCH"
       ],
       "contractVersion": 2,
       "minContractVersion": 2,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.1.zip",
-      "sha256": "1eeba0ac25a2f233ffd3206c6ec7045c645ae57f91715c677f9f0df28f726022"
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.2.zip",
+      "sha256": "87571ecdb3b7f77fd0683b7811c88e27ff9f1e6c3fff01ea93d3d52842e3264e"
     }
   ]
 }
