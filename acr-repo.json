@@ -9,15 +9,15 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.0.2",
-      "description": "机工士 PvE 循环。恢复 AE3 机工状态图标、Logo、QT 和热键独立悬浮窗，支持拖动、单项隐藏与一键收起。输入 /ae hub 打开「经典悬浮窗」。",
+      "version": "4.0.3",
+      "description": "机工士 PvE 循环。点击经典悬浮窗 Logo 设置循环参数、AE4 增强和技能优先级。支持显示 AE4 全局开关状态、跟随副本模式和 QT 联动。",
       "jobs": [
         "MCH"
       ],
       "contractVersion": 2,
       "minContractVersion": 2,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.2.zip",
-      "sha256": "87571ecdb3b7f77fd0683b7811c88e27ff9f1e6c3fff01ea93d3d52842e3264e"
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.3.zip",
+      "sha256": "1fa6b878146bd373e38f87c0425dcd36802ee2db8e8d30cf341165db458f55a4"
     }
   ]
 }

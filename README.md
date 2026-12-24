@@ -20,6 +20,15 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。已在 AEAssist4 1.4.1 上做模拟验证。
 
+### 4.0.3 经典设置与 AE4 联动
+
+点击 Logo 或按住 Shift 点击机工图标，在「外观与布局」「循环参数」「AE4 增强」「技能优先级」之间切换。技能优先级与原生页共用拖拽排序。
+
+- 循环参数和增强选项默认跟随 AE4。带星号的参数已在本机单独保存。AE4 或时间轴改动同一项后，该项自动交回 AE4。也可点击「本页跟随 AE4」清除本页覆盖。
+- 「AE4 增强」可查看全局开关。受限制的 QT 会熄灭，右上角实心点代表本地已开，空心点代表本地已关。修改 QT 不会改写全局开关。
+- 「跟随 AE4 副本模式」默认开启。切换日常或高难时联动减伤、AOE 和爆发药，之后仍可单独调整。在「AE4 增强」可关闭模式联动。
+- 远敏自动速行位于 AE4「共通技能 → 动作使用与控制」，脱战移动时触发。经典「循环参数」另有副本脱战自动速行，建议只开一处。
+
 ### 4.0.2 恢复 AE3 独立悬浮窗
 
 输入 `/ae hub`，打开 **经典悬浮窗**，点击「弹出独立窗口」。机工状态图标、Logo、QT 和热键各自独立，默认在屏幕左上方。已有经典布局的玩家首次升级时默认弹出。
@@ -48,7 +57,7 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr-repo.json
 
 ### 首次安装并使用四图标布局
 
-1. [下载包含默认布局的 4.0.2 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.2-DefaultLayout.zip)。
+1. [下载包含默认布局的 4.0.3 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.3-DefaultLayout.zip)。
 2. 关闭游戏后，将压缩包里的 `ACR` 和 `CombatRoutine` 文件夹合并到 `pluginConfigs/AEAssist4/` 下。已有个人布局时保留原有的 `overlay-layout.json`。
 3. 启动游戏，在 AEAssist4 中选择 **Lcc Machinist**。机工热键默认显示爆发药、极限技、冲刺和内丹，另 9 个键盘绑定仍可使用。机工开关分三列，底部两排是联动按钮。若浮窗超出屏幕，可在 AEAssist4 浮窗设置中重置位置。
 
