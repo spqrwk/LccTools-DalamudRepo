@@ -28,27 +28,28 @@
   },
   {
     "Author": "lcc",
-    "Name": "FramePilot 帧率助手",
+    "Name": "FramePilot 性能监控",
     "InternalName": "FramePilot",
-    "AssemblyVersion": "0.9.1.0",
-    "Punchline": "可独立运行，按实测结果选择线程调度，不调整画质和人数。",
-    "Description": "Windows x64 试用版。可独立运行，默认不调整线程调度，不修改其他插件的设置。用 /fpilot bench 测量当前帧率和帧时间。用 /fpilot tune 对比可用方案（60～120 秒），仅当实测收益达标时才在本次加载期间启用。用 /fpilot off 停止并还原。已有 CPU 核心限制时，请使用 /fpilot bench。",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "在游戏中按插件和方法查看托管调用栈及内存分配。",
+    "Description": "Windows x64。输入 /fpilot 打开性能监控，选择 10、30 或 60 秒采样。可按线程、阶段、插件和方法筛选。采样时启动随包安装的本地诊断程序，可能短暂影响帧率。报告仅在本机显示，栈样本占比不等于 CPU 使用率。已移除旧版线程调度和优化功能。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/spqrwk/LccTools-DalamudRepo",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "Tags": [
       "performance",
-      "fps"
+      "profiler",
+      "monitor"
     ],
     "IconUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/icons/framepilot.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.9.1.0",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.9.1.0",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=0.9.1.0",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=1.0.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=1.0.0.0",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/plugins/FramePilot/latest.zip?v=1.0.0.0",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798067262,
-    "Changelog": "支持本机性能分析工具按需采集更新、名牌和绘制阶段的时间标记。未启用采集时不发送标记，默认调度不变。"
+    "LastUpdate": 1798071120,
+    "Changelog": "改为纯性能监控。随包提供本地采样器，在游戏内查看插件、方法、线程和阶段，支持搜索、排序和复制摘要。移除旧版调度、绑核和对照测试。"
   }
 ]
