@@ -18,7 +18,20 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 ## AEAssist4 外部 ACR · Lcc Machinist
 
-机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.8 已在 AEAssist4 1.6.0 和 1.6.1 上通过离线模拟。
+机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.10 已在 AEAssist4 1.6.0 和 1.6.1 上通过离线模拟。
+
+### 4.0.9–4.0.10 自绘主控与一键切模式
+
+点击 **Logo → 自绘主控**，勾选「自绘面板优先」。这里可以操作隐藏的 QT、暂停或恢复本地循环，并调整 AE4 开放的七项全局开关。手动选择的模式、QT 和参数保存在本机，不再被 AE4 的普通设置变化覆盖。未调整的项目仍读取原生值。
+
+开启自绘优先后，点击浮窗模式 QT 或在自绘设置里手动切换高难／日随，会同时修改本地预设和 AE4 的四项全局设置，无需另点同步。
+
+| 切换到 | AE4 副本模式 | AOE | 自动减伤 | 自动爆发药 |
+|---|---|---|---|---|
+| 高难 | 高难 | 关 | 关 | **开** |
+| 日随 | 日常 | 开 | 开 | 关 |
+
+**注意：切到高难会开启 AE4 全局自动爆发药。** 切换后仍可单独调整。加载、自动识别和宏不会触发全局联动，时间轴停手等限制仍然生效。关闭「自绘面板优先」可恢复原来的模式跟随设置。
 
 ### 4.0.8 自绘模式切换修复
 
@@ -76,7 +89,7 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr-repo.json
 
 ### 首次安装并使用四图标布局
 
-1. [下载包含默认布局的 4.0.8 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.8-DefaultLayout.zip)。
+1. [下载包含默认布局的 4.0.10 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.10-DefaultLayout.zip)。
 2. 关闭游戏后，将压缩包里的 `ACR` 和 `CombatRoutine` 文件夹合并到 `pluginConfigs/AEAssist4/` 下。已有个人布局时保留原有的 `overlay-layout.json`。
 3. 启动游戏，在 AEAssist4 中选择 **Lcc Machinist**。机工热键默认显示爆发药、极限技、冲刺和内丹，另 9 个键盘绑定仍可使用。机工开关分三列，底部两排是联动按钮。若浮窗超出屏幕，可在 AEAssist4 浮窗设置中重置位置。
 
