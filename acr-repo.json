@@ -9,15 +9,15 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.0.7",
-      "description": "机工士 PvE 循环，支持 AE4 1.6.0。经典悬浮窗新增机制辅助指引、可选战斗预警条、精简 QT 与三种机器人召唤策略。默认保留经典决策。",
+      "version": "4.0.8",
+      "description": "机工士 PvE 循环，支持 AE4 1.6.1。自绘 QT 直接显示高难／日随模式，提示同步范围，修复清除临时调整及切换时模式回退的问题。",
       "jobs": [
         "MCH"
       ],
       "contractVersion": 2,
       "minContractVersion": 2,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.7.zip",
-      "sha256": "3b02625356ed342e1ae27235c0628d05ecc24b9cf391427f564e158c62d1c618"
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.8.zip",
+      "sha256": "57b5c855469728b89621692409093d570e7bc5b49e5198a2fe7167fb88ca7246"
     }
   ]
 }
