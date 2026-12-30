@@ -18,7 +18,13 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 ## AEAssist4 外部 ACR · Lcc Machinist
 
-机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.10 已在 AEAssist4 1.6.0 和 1.6.1 上通过离线模拟。
+机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.11 已在 AEAssist4 1.6.0 和 1.7.3 上通过离线模拟，每套宿主 33 个战斗场景。
+
+### 4.0.11 道中留爆发实时反映 QT
+
+- 拉怪或残血判断需要留爆发时，**野火、超荷、整备、机器人 QT 会自动熄灭并显示「· 留」**，悬停显示触发原因。组合爆发 QT 标明部分受限，枪管加热仍按原逻辑执行，钻头等工具技不受影响。
+- 只是显示自动限制，不修改手动开关和保存的布局。条件解除后按你的选择恢复，期间手动关闭的项目不会被自动重新打开。暂停或实时数据过期时不再显示旧的保留状态。
+- 自绘主控新增状态和入口，**Logo → 道中留爆发** 可查看怪数、怪群血量、目标估算寿命、坦克移动检测，也可调整全局许可、两类开关和三个阈值。全局许可点击即同步 AE4，无需额外同步按钮。原有战斗条件不变。
 
 ### 4.0.9–4.0.10 自绘主控与一键切模式
 
@@ -89,7 +95,7 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr-repo.json
 
 ### 首次安装并使用四图标布局
 
-1. [下载包含默认布局的 4.0.10 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.10-DefaultLayout.zip)。
+1. [下载包含默认布局的 4.0.11 完整包](https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.11-DefaultLayout.zip)。
 2. 关闭游戏后，将压缩包里的 `ACR` 和 `CombatRoutine` 文件夹合并到 `pluginConfigs/AEAssist4/` 下。已有个人布局时保留原有的 `overlay-layout.json`。
 3. 启动游戏，在 AEAssist4 中选择 **Lcc Machinist**。机工热键默认显示爆发药、极限技、冲刺和内丹，另 9 个键盘绑定仍可使用。机工开关分三列，底部两排是联动按钮。若浮窗超出屏幕，可在 AEAssist4 浮窗设置中重置位置。
 

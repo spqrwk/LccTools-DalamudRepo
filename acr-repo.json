@@ -9,15 +9,15 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.0.10",
-      "description": "机工士 PvE 循环，支持 AE4 1.6.1。新增「自绘主控」。开启自绘面板优先后，切高难／日随同步 AE4 副本模式、AOE、自动减伤和自动爆发药。高难开启自动爆发药，日随关闭。",
+      "version": "4.0.11",
+      "description": "机工士 PvE 循环，已在 AE4 1.6.0 和 1.7.3 离线验证。道中留爆发触发时，受限 QT 自动熄灭并标「留」，悬停查看原因；解除后按手动选择恢复。保留自绘优先和高难／日随一键同步 AE4。",
       "jobs": [
         "MCH"
       ],
       "contractVersion": 2,
       "minContractVersion": 2,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.10.zip",
-      "sha256": "0282dbf7e2e3b785b9659ece0447b7b6db5fb76f42ba476bfe870bd10dab90f9"
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.11.zip",
+      "sha256": "e054897323043e7a646d471ef2445868c802bd79b6b058e2e4c6a47f90a450d1"
     }
   ]
 }
