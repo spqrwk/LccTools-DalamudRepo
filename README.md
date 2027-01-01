@@ -18,21 +18,27 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 ## AEAssist4 外部 ACR · Lcc Machinist
 
-### 当前版本 4.1.0 · AE4 标准重构
+### 当前版本 4.1.1 · 自绘版本更新与进度条
 
-**需要 AEAssist4 1.8.7 或后续兼容版本（契约 v3）。** 支持自绘自动技能管理、宿主运行控制、13 项循环热键绑定和 19 项机制配置。高难／日随一键联动和留爆发 QT 保留。
+**需要 AEAssist4 1.8.7 或后续兼容版本（契约 v3）。** 自绘设置新增版本更新页，支持从作者仓库检查、下载、校验、备份和安装。下载有真实进度条，可取消及重试，保留个人设置和布局。
 
-- [下载 4.1.0 手动安装完整包](acr/LccMch/LccMch-v4.1.0-DefaultLayout.zip)
-- [安装步骤、更新说明和验证范围](acr/LccMch/LccMch-v4.1.0.md)
-- [SHA-256 校验清单](acr/LccMch/LccMch-v4.1.0-checksums.json)
+- [下载 4.1.1 手动安装完整包](acr/LccMch/LccMch-v4.1.1-DefaultLayout.zip)
+- [安装步骤、更新说明和验证范围](acr/LccMch/LccMch-v4.1.1.md)
+- [SHA-256 校验清单](acr/LccMch/LccMch-v4.1.1-checksums.json)
 
-新版 AE4 已退役旧的外部 ACR 订阅安装入口，仍支持 ACR/ 目录加载。请使用上面的手动安装包，已有布局时只更新 ACR/LccMch，保留 CombatRoutine/Settings。本仓库原 acr-repo.json 地址保留；无法通过新版宿主刷新该旧订阅自动安装。
+**4.1.0 及更早版本先手动覆盖一次 4.1.1**，之后通过 **Logo → 版本更新 → 检查更新 → 下载并校验 → 备份并安装** 操作。安装需脱战并暂停、停止或停用循环，完成后重载外部 ACR 或重启 AE4 生效。已有布局时只更新 ACR/LccMch，保留 CombatRoutine/Settings。
+
+新版 AE4 已退役旧的外部 ACR 订阅安装入口，仍支持 ACR/ 目录加载；本仓库保留 acr-repo.json，LccMch 自绘更新器直接读取该清单。自动技能管理、七项宿主全局开关、13 项循环热键、19 项机制配置、高难／日随联动和留爆发 QT 继续保留。
 
 本次只发布编译包，不公开源码或调试符号，不改动 Dalamud 插件订阅。
 
+### 4.1.0 · AE4 标准重构
+
+[历史安装包与更新说明](acr/LccMch/LccMch-v4.1.0.md)。
+
 ### 历史版本说明（4.0.x）
 
-以下记录描述旧版宿主和旧安装入口；当前 4.1.0 以本节上方的安装说明和兼容要求为准。
+以下记录描述旧版宿主和旧安装入口；当前 4.1.1 以本节上方的安装说明和兼容要求为准。
 
 机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.11 已在 AEAssist4 1.6.0 和 1.7.3 上通过离线模拟，每套宿主 33 个战斗场景。
 

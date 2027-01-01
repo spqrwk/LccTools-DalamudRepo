@@ -9,15 +9,15 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.1.0",
-      "description": "需要 AE4 1.8.7 或后续兼容版本（契约 v3）。AE4 标准重构，新增自绘自动技能、宿主运行状态、13 项热键和 19 项机制配置管理；保留高难／日随一键联动与留爆发 QT。新版 AE4 已退役旧订阅安装入口，请下载 DefaultLayout 包按说明手动安装，保留已有布局。",
+      "version": "4.1.1",
+      "description": "需要 AE4 1.8.7 或后续兼容版本（契约 v3）。新增自绘版本更新页：仓库检查、真实下载进度条、取消重试、SHA-256 和包身份校验、脱战安装、备份回滚。保留已有设置与布局，安装后需重载 ACR。4.1.0 及更早版本先手动覆盖一次 4.1.1，之后可从面板更新。",
       "jobs": [
         "MCH"
       ],
       "contractVersion": 3,
       "minContractVersion": 3,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.1.0.zip",
-      "sha256": "9be4dcd0e20cc888b360661e25b5949e52eb2f1e704d5e64eb1b7b90eec8c1ae",
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.1.1.zip",
+      "sha256": "c6f410cdbab8f396e55e149d6bd2d42159faa574a911c2ba14445b3c74ce38ef",
       "minHostVersion": "1.8.7"
     }
   ]
