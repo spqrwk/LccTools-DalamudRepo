@@ -18,6 +18,22 @@ https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/pluginmaster.
 
 ## AEAssist4 外部 ACR · Lcc Machinist
 
+### 当前版本 4.1.0 · AE4 标准重构
+
+**需要 AEAssist4 1.8.7 或后续兼容版本（契约 v3）。** 支持自绘自动技能管理、宿主运行控制、13 项循环热键绑定和 19 项机制配置。高难／日随一键联动和留爆发 QT 保留。
+
+- [下载 4.1.0 手动安装完整包](acr/LccMch/LccMch-v4.1.0-DefaultLayout.zip)
+- [安装步骤、更新说明和验证范围](acr/LccMch/LccMch-v4.1.0.md)
+- [SHA-256 校验清单](acr/LccMch/LccMch-v4.1.0-checksums.json)
+
+新版 AE4 已退役旧的外部 ACR 订阅安装入口，仍支持 ACR/ 目录加载。请使用上面的手动安装包，已有布局时只更新 ACR/LccMch，保留 CombatRoutine/Settings。本仓库原 acr-repo.json 地址保留；无法通过新版宿主刷新该旧订阅自动安装。
+
+本次只发布编译包，不公开源码或调试符号，不改动 Dalamud 插件订阅。
+
+### 历史版本说明（4.0.x）
+
+以下记录描述旧版宿主和旧安装入口；当前 4.1.0 以本节上方的安装说明和兼容要求为准。
+
 机工士 PvE 循环，支持多套起手、四项工具技能拖拽排序、加热野火与攒资源联动、13 个热键。4.0.11 已在 AEAssist4 1.6.0 和 1.7.3 上通过离线模拟，每套宿主 33 个战斗场景。
 
 ### 4.0.11 道中留爆发实时反映 QT

@@ -1,0 +1,17 @@
+{
+  "version": "4.1.0",
+  "minimumHost": "AEAssist4 1.8.7 with compatible contracts",
+  "contractVersion": 3,
+  "hostCommit": "6627597eced555d694e5d76f5c82546695355f33",
+  "archives": {
+    "LccMch-v4.1.0-DefaultLayout.zip": "accc02361058180d761df1fc8bbae025de068388892e37bb055524704d4f5d71",
+    "LccMch-v4.1.0.zip": "9be4dcd0e20cc888b360661e25b5949e52eb2f1e704d5e64eb1b7b90eec8c1ae"
+  },
+  "runtimeFiles": {
+    "LccMch.dll": "74171624a7c94ca459e1120ed1da6488d0060de9abc2cac6eda04b81a25c75e5",
+    "AEAssist4.ACR.Common.dll": "77fe2be11e180745e666b7a46b2fd75284fe6647361d684a040d96d3fd2ad0df",
+    "LICENSE.AEAssist.txt": "5bbc870ee751f0b0e4f9c00c0adb60691f54889cd390dab8c3cf8a723686d142",
+    "timeline-api.md": "ae589658055c63f6b08556445fd21a9c6cbaaab07e7bc3467db6e153ac2cb29b",
+    "timeline-api.json": "1fa2b06cf10c8df2fedf3059428b3f67186654228e120d9476047ef705b41aa7"
+  }
+}

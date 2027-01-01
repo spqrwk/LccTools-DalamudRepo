@@ -9,15 +9,16 @@
       "packageId": "LccMch",
       "displayName": "Lcc Machinist · 机工士",
       "author": "Lcc",
-      "version": "4.0.11",
-      "description": "机工士 PvE 循环，已在 AE4 1.6.0 和 1.7.3 离线验证。道中留爆发触发时，受限 QT 自动熄灭并标「留」，悬停查看原因；解除后按手动选择恢复。保留自绘优先和高难／日随一键同步 AE4。",
+      "version": "4.1.0",
+      "description": "需要 AE4 1.8.7 或后续兼容版本（契约 v3）。AE4 标准重构，新增自绘自动技能、宿主运行状态、13 项热键和 19 项机制配置管理；保留高难／日随一键联动与留爆发 QT。新版 AE4 已退役旧订阅安装入口，请下载 DefaultLayout 包按说明手动安装，保留已有布局。",
       "jobs": [
         "MCH"
       ],
-      "contractVersion": 2,
-      "minContractVersion": 2,
-      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.0.11.zip",
-      "sha256": "e054897323043e7a646d471ef2445868c802bd79b6b058e2e4c6a47f90a450d1"
+      "contractVersion": 3,
+      "minContractVersion": 3,
+      "downloadUrl": "https://raw.githubusercontent.com/spqrwk/LccTools-DalamudRepo/main/acr/LccMch/LccMch-v4.1.0.zip",
+      "sha256": "9be4dcd0e20cc888b360661e25b5949e52eb2f1e704d5e64eb1b7b90eec8c1ae",
+      "minHostVersion": "1.8.7"
     }
   ]
 }
